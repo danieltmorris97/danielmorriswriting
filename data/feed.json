@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1056,
+  "count": 1057,
   "items": [
+   {
+    "title": "PGL Major Singapore 2026 Stage 3 Results Day 2: Falcons and G2 Flounder",
+    "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-results-day-2",
+    "date": "2026-12-03"
+   },
    {
     "title": "PGL Major Singapore 2026 Stage 3 Results Day 1: Vitality Fall To Opening Loss",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-results-day-1",
@@ -46,17 +51,42 @@
     "title": "PGL Major Singapore 2026 Results Day 1: The Action Begins",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-results-day-1",
     "date": "2026-11-24"
-   },
-   {
-    "title": "Five Teams to Watch at PGL Major Singapore 2026",
-    "url": "https://www.hotspawn.com/counter-strike/news/five-teams-to-watch-at-pgl-major-singapore-2026",
-    "date": "2026-11-23"
    }
   ]
  },
  "gamerant": {
-  "count": 1828,
+  "count": 1834,
   "items": [
+   {
+    "title": "GTA 6 Originally Had 3 Protagonists",
+    "url": "https://gamerant.com/gta-6-three-protagonists/",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Diablo 4 Season 16 Made a Bunch of Changes Not Mentioned in the Patch Notes",
+    "url": "https://gamerant.com/diablo-4-season-16-undocumented-changes/",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "New Free Red Dead Redemption 2 Downloads Revealed for Christmas",
+    "url": "https://gamerant.com/red-dead-online-christmas-event-2026/",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "GTA 6 Holiday Event Hints at New Christmas Content",
+    "url": "https://gamerant.com/gta-6-holiday-event/",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Xbox Game Pass Users Are Getting 6 Bethesda Freebies Right Before Christmas",
+    "url": "https://gamerant.com/xbox-game-pass-bethesda-dlc-december-2026/",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "December 10 is Suddenly an Exciting Day for The Witcher 4 Fans",
+    "url": "https://gamerant.com/the-witcher-4-game-awards-teaser-december-10-2026/",
+    "date": "2026-12-03"
+   },
    {
     "title": "GTA 6 Players Need to Circle December 7 on Their Calendars",
     "url": "https://gamerant.com/gta-6-future-updates-release-december-7-2026/",
@@ -86,36 +116,6 @@
     "title": "One Diablo 4 Season 16 S-Tier Build is Getting an Exciting Buff",
     "url": "https://gamerant.com/diablo-4-season-16-s-tier-builds-ball-lightning-sorcerer/",
     "date": "2026-12-01"
-   },
-   {
-    "title": "Today is Suddenly an Exciting Day for Gears of War Fans",
-    "url": "https://gamerant.com/gears-of-war-e-day-season-2-legacy/",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Rockstar Teases Future GTA 6 Map Expansions",
-    "url": "https://gamerant.com/gta-6-map-expansions/",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "New GTA 6 Update Patch Notes Released for November 30",
-    "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Rockstar Confirms Why Certain GTA 6 Weapons Were Cut",
-    "url": "https://gamerant.com/gta-6-realistic-weapons-cut-content/",
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Cyberpunk 2077 is a Whole New Game With New Mod",
-    "url": "https://gamerant.com/cyberpunk-2077-new-third-person-mod/",
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Diablo 4 Mounts Are Getting a Big Buff in Season 16",
-    "url": "https://gamerant.com/diablo-4-season-16-mounts-speed-buff/",
-    "date": "2026-11-29"
    }
   ]
  },
