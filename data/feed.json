@@ -55,8 +55,18 @@
   ]
  },
  "gamerant": {
-  "count": 1841,
+  "count": 1843,
   "items": [
+   {
+    "title": "Cyberpunk 2077 Gets New Update For December 2026",
+    "url": "https://gamerant.com/cyberpunk-2077-december-2026-update-patch-notes/",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Back 4 Blood 2 Leaked Before The Game Awards",
+    "url": "https://gamerant.com/back-4-blood-2-leak/",
+    "date": "2026-12-08"
+   },
    {
     "title": "Unofficial GTA 6 PC Port is Making Big Progress Again",
     "url": "https://gamerant.com/gta-6-unofficial-pc-port-progress-cnf-larp/",
@@ -106,16 +116,6 @@
     "title": "New Free Red Dead Redemption 2 Downloads Revealed for Christmas",
     "url": "https://gamerant.com/red-dead-online-christmas-event-2026/",
     "date": "2026-12-03"
-   },
-   {
-    "title": "GTA 6 Holiday Event Hints at New Christmas Content",
-    "url": "https://gamerant.com/gta-6-holiday-event/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Xbox Game Pass Users Are Getting 6 Bethesda Freebies Right Before Christmas",
-    "url": "https://gamerant.com/xbox-game-pass-bethesda-dlc-december-2026/",
-    "date": "2026-12-03"
    }
   ]
  },
@@ -131,7 +131,7 @@
   "7593458460151254294": 1200000,
   "7600500931897101590": 1100000,
   "7584916975340539158": 1100000,
-  "7590110537942306070": 839700,
+  "7590110537942306070": 839800,
   "7610516609177865494": 565600,
   "7574897114036145430": 392500,
   "7609775208869711126": 387400
