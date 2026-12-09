@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1060,
+  "count": 1061,
   "items": [
+   {
+    "title": "Falcons officially bench karrigan and kyousuke after season of failure",
+    "url": "https://www.hotspawn.com/counter-strike/news/falcons-bench-karrigan-kyousuke",
+    "date": "2026-12-09"
+   },
    {
     "title": "PGL Major Singapore 2026 Stage 3 Day 5 Results: NIP’s Major Dream Continues Into Playoffs",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-day-5-results",
@@ -46,17 +51,22 @@
     "title": "PGL Major Singapore 2026 Stage 2 Results Day 1: G2 Stay Perfect",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-day-1-results",
     "date": "2026-11-28"
-   },
-   {
-    "title": "PGL Major Singapore 2026 Day 4 Results: 100 Thieves Survive at the Finish Line",
-    "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-day-4-results",
-    "date": "2026-11-27"
    }
   ]
  },
  "gamerant": {
-  "count": 1843,
+  "count": 1845,
   "items": [
+   {
+    "title": "GTA 6 Online Release Window Gets New Update",
+    "url": "https://gamerant.com/gta-6-online-release-window/",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "New Portal 2 Update Quietly Removes Important Feature After 15 Years",
+    "url": "https://gamerant.com/portal-2-co-op-matchmaking-disabled/",
+    "date": "2026-12-09"
+   },
    {
     "title": "Cyberpunk 2077 Gets New Update For December 2026",
     "url": "https://gamerant.com/cyberpunk-2077-december-2026-update-patch-notes/",
@@ -105,16 +115,6 @@
    {
     "title": "GTA 6 Originally Had 3 Protagonists",
     "url": "https://gamerant.com/gta-6-three-protagonists/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Diablo 4 Season 16 Made a Bunch of Changes Not Mentioned in the Patch Notes",
-    "url": "https://gamerant.com/diablo-4-season-16-undocumented-changes/",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "New Free Red Dead Redemption 2 Downloads Revealed for Christmas",
-    "url": "https://gamerant.com/red-dead-online-christmas-event-2026/",
     "date": "2026-12-03"
    }
   ]
