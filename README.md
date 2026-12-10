@@ -13,6 +13,7 @@ My writing portfolio. It's a plain static site (HTML, CSS and a little JavaScrip
 | `assets/css/style.css` | All the styling (the live white and cyan colours are near the top under `:root[data-theme="light"]`; the unused dark theme's colours are just above, under `:root`) |
 | `assets/js/main.js` | Archive filters, mobile menu, light/dark switch (turned off), scroll animations |
 | `assets/img/work/` | Article thumbnails |
+| `assets/img/og-image.jpg` | The picture shown when the site is shared on social media (1200×630). Its "3,600+ articles" is part of the picture, so it doesn't update itself; bump the `?v=` on the `og:image` tag in `index.html` whenever it's replaced |
 | `esports/`, `hotspawn/`, `cheatcc/`, `destructoid/`, `gamerant/` | Redirects so links to the old Squarespace pages still work |
 
 ## Adding an article to the archive
