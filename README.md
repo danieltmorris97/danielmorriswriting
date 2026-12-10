@@ -10,8 +10,8 @@ My writing portfolio. It's a plain static site (HTML, CSS and a little JavaScrip
 | `scripts/update_feed.py` | Fetches my latest Hotspawn and GameRant headlines and article counts |
 | `.github/workflows/update-feed.yml` | Runs that script on GitHub every 3 hours |
 | `data/feed.json` | The last headlines and counts the script fetched |
-| `assets/css/style.css` | All the styling (colours are at the top, under `:root`) |
-| `assets/js/main.js` | Archive filters, mobile menu, scroll animations |
+| `assets/css/style.css` | All the styling (dark colours are at the top under `:root`, the white and cyan light theme right below it under `:root[data-theme="light"]`) |
+| `assets/js/main.js` | Archive filters, mobile menu, light/dark switch, scroll animations |
 | `assets/img/work/` | Article thumbnails |
 | `esports/`, `hotspawn/`, `cheatcc/`, `destructoid/`, `gamerant/` | Redirects so links to the old Squarespace pages still work |
 
@@ -47,6 +47,12 @@ Every 3 hours GitHub runs `scripts/update_feed.py`. It pulls my six newest Hotsp
 - To refresh right now: GitHub → **Actions** → **Update latest articles** → **Run workflow**.
 - If a site can't be reached, the feed keeps its last good headlines. If GameRant changes its page layout, the run shows a warning on the Actions tab.
 - GitHub pauses scheduled jobs in repositories with no activity for 60 days. The bot's own commits count as activity, so this only matters if I stop publishing for two months; re-enable it from the Actions tab if so.
+
+## Light mode
+
+The sun/moon button in the header switches between the dark (lime) theme and a light (white and cyan) one. Dark is the default; a visitor's choice is saved in their browser and applied before the page draws, so there's no flash.
+
+Both themes share the same colour names. The accent comes in three strengths so it stays readable on white: `--accent` fills buttons, bars and borders, `--accent-ink` is for accent-coloured text and icons, and `--accent-display` is for the big headline words. In the dark theme all three are the same lime.
 
 ## Publishing changes
 

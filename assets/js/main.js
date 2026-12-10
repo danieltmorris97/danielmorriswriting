@@ -27,6 +27,28 @@
     });
   }
 
+  // ---- Light/dark theme (a saved choice is applied by the inline script in <head>, before first paint) ----
+  var themeBtn = document.querySelector(".theme-toggle");
+  if (themeBtn) {
+    var root = document.documentElement;
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
+    var syncTheme = function () {
+      var light = root.getAttribute("data-theme") === "light";
+      themeBtn.setAttribute("aria-pressed", String(light));
+      themeBtn.title = light ? "Switch to dark mode" : "Switch to light mode";
+      if (themeMeta) themeMeta.setAttribute("content", light ? "#ffffff" : "#0a0c10");
+    };
+    themeBtn.addEventListener("click", function () {
+      var light = root.getAttribute("data-theme") !== "light";
+      if (light) root.setAttribute("data-theme", "light");
+      else root.removeAttribute("data-theme");
+      try { localStorage.setItem("theme", light ? "light" : "dark"); } catch (e) {}
+      syncTheme();
+    });
+    syncTheme();
+    themeBtn.hidden = false;
+  }
+
   // ---- Highlight the nav link for the section in view ----
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]:not(.nav-cta)'));
   if ("IntersectionObserver" in window && navLinks.length) {
