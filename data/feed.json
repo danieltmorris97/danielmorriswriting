@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1062,
+  "count": 1063,
   "items": [
+   {
+    "title": "NAVI put down FUT and head to PGL Major Singapore 2026 Semi-Finals",
+    "url": "https://www.hotspawn.com/counter-strike/news/navi-head-to-pgl-major-singapore-2026-semi-finals",
+    "date": "2026-12-10"
+   },
    {
     "title": "G2 smash NIP to progress to PGL Major Singapore 2026 Semi-Finals",
     "url": "https://www.hotspawn.com/counter-strike/news/g2-progress-to-pgl-major-singapore-2026-semi-finals",
@@ -46,11 +51,6 @@
     "title": "PGL Major Singapore 2026 Stage 2 Results Day 4: 100 Thieves Continue Miracle Run",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-results-day-4",
     "date": "2026-12-01"
-   },
-   {
-    "title": "PGL Major Singapore 2026 Stage 2 Results Day 3: Astralis Are So Back",
-    "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-results-day-3",
-    "date": "2026-11-30"
    }
   ]
  },
