@@ -1,7 +1,8 @@
 /* Daniel Morris — portfolio
-   Direction: esports broadcast. Dark canvas, condensed display type,
-   lime accent, mono for data and labels. A white and cyan light theme
-   (html[data-theme="light"]) can be switched on from the header. */
+   Direction: esports broadcast. Condensed display type, mono for data and labels.
+   The live site uses the white and cyan light theme (html[data-theme="light"], set in
+   index.html). The original dark, lime theme below is the base and is kept for possible
+   future use, but visitors never see it while the header switch is turned off. */
 
 @font-face { font-family: "Barlow Condensed"; font-weight: 700; font-style: normal; font-display: swap; src: url("../fonts/BarlowCondensed-700.woff2") format("woff2"); }
 @font-face { font-family: "Barlow Condensed"; font-weight: 800; font-style: normal; font-display: swap; src: url("../fonts/BarlowCondensed-800.woff2") format("woff2"); }
@@ -48,7 +49,7 @@
   --header-h: 64px;
 }
 
-/* Light theme: white canvas, cyan accent. Chosen with the header toggle and remembered per visitor. */
+/* Light theme: white canvas, cyan accent. This is the theme visitors see. */
 :root[data-theme="light"] {
   color-scheme: light;
 
@@ -226,7 +227,7 @@ ul, ol { padding: 0; list-style: none; }
 .menu-toggle[aria-expanded="true"] .icon-open { display: none; }
 .menu-toggle[aria-expanded="true"] .icon-close { display: block; }
 
-/* Light/dark switch: shows a sun in dark mode and a moon in light mode */
+/* Light/dark switch (currently turned off, so hidden): shows a sun in dark mode and a moon in light mode */
 .theme-toggle {
   display: inline-flex; flex: none; width: 40px; height: 40px; align-items: center; justify-content: center;
   background: transparent; border: 1px solid var(--line-strong); color: var(--text-2); cursor: pointer;
@@ -238,7 +239,7 @@ ul, ol { padding: 0; list-style: none; }
 :root[data-theme="light"] .theme-toggle .icon-sun { display: none; }
 :root[data-theme="light"] .theme-toggle .icon-moon { display: block; }
 
-/* Below 900px the full nav plus the theme switch no longer fits on one line */
+/* Below 900px the full nav (plus the theme switch, when it's on) no longer fits comfortably on one line */
 @media (max-width: 900px) {
   .menu-toggle { display: inline-flex; order: 1; }
   .theme-toggle { width: 44px; height: 44px; }

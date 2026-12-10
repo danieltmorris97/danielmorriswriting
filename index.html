@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en-GB" class="no-js">
+<html lang="en-GB" class="no-js" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daniel Morris | Esports &amp; Gaming Journalist</title>
   <meta name="description" content="Daniel Morris is an esports and gaming journalist and Counter-Strike Content Lead at Hotspawn, with 3,600+ articles across GameRant, Hotspawn, Esports.net, Destructoid and CheatCC.">
   <link rel="canonical" href="https://www.danielmorriswriting.co.uk/">
-  <meta name="theme-color" content="#0a0c10">
+  <meta name="theme-color" content="#ffffff">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Daniel Morris">
@@ -23,10 +23,13 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/BarlowCondensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=7a19f16e">
+  <link rel="stylesheet" href="assets/css/style.css?v=f9857d3d">
   <script>
     document.documentElement.classList.replace("no-js", "js");
-    try { if (localStorage.getItem("theme") === "light") document.documentElement.setAttribute("data-theme", "light"); } catch (e) {}
+    // Light is the only theme visitors see. The dark theme and its header switch are kept but turned off:
+    // change THEME_SWITCH to true to offer them again (see "Themes" in the README).
+    window.THEME_SWITCH = false;
+    if (window.THEME_SWITCH) { try { if (localStorage.getItem("theme") === "dark") document.documentElement.removeAttribute("data-theme"); } catch (e) {} }
   </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Daniel Morris", "url": "https://www.danielmorriswriting.co.uk/", "image": "https://www.danielmorriswriting.co.uk/assets/img/daniel.webp", "jobTitle": "Counter-Strike Content Lead", "worksFor": {"@type": "Organization", "name": "Hotspawn", "url": "https://www.hotspawn.com/"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "York St John University"}, "address": {"@type": "PostalAddress", "addressLocality": "Liverpool", "addressCountry": "GB"}, "knowsAbout": ["Counter-Strike 2", "Esports journalism", "Video games"], "sameAs": ["https://www.linkedin.com/in/daniel-morris-5b7b741b6/", "https://bsky.app/profile/danieltmorris.bsky.social", "https://x.com/__dannymorris", "https://www.instagram.com/___danielmorris/", "https://www.hotspawn.com/author/danielmorris", "https://gamerant.com/author/daniel-thomas-morris/", "https://www.esports.net/author/danielm/", "https://www.destructoid.com/author/daniel-morris/", "https://www.cheatcc.com/author/daniel-morris/"], "email": "danielmorriswriting@proton.me"}</script>
 </head>
@@ -1292,6 +1295,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=57cce618" defer></script>
+  <script src="assets/js/main.js?v=f9c30859" defer></script>
 </body>
 </html>

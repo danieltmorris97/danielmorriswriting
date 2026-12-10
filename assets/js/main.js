@@ -27,9 +27,11 @@
     });
   }
 
-  // ---- Light/dark theme (a saved choice is applied by the inline script in <head>, before first paint) ----
+  // ---- Light/dark switch. Off unless window.THEME_SWITCH is set to true in index.html's <head>; while it's
+  // off the button stays hidden and every visitor gets the light theme. (When on, a saved choice is applied
+  // by that same <head> script, before first paint.) ----
   var themeBtn = document.querySelector(".theme-toggle");
-  if (themeBtn) {
+  if (themeBtn && window.THEME_SWITCH) {
     var root = document.documentElement;
     var themeMeta = document.querySelector('meta[name="theme-color"]');
     var syncTheme = function () {
