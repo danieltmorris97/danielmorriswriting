@@ -293,8 +293,19 @@ ul, ol { padding: 0; list-style: none; }
 .hero-outlets a:focus-visible .logo-mark,
 .latest-col:hover .logo-mark,
 .latest-col:focus-within .logo-mark { filter: brightness(1) invert(0); }
-/* GameRant's real logo has white lettering, which would vanish on white, so it stays black in light mode */
-:root[data-theme="light"] .logo-mark.logo-gamerant { filter: var(--logo-filter); }
+/* GameRant's real logo has white "GAME" lettering, which would vanish on white. So in light mode its hover
+   redraws the logo through a mask of itself: near-black "GAME" (left 53.7%) and the brand orange "RANT".
+   object-position pushes the image's own pixels out of view so only the recoloured version shows. */
+:root[data-theme="light"] .hero-outlets a:hover .logo-gamerant,
+:root[data-theme="light"] .hero-outlets a:focus-visible .logo-gamerant,
+:root[data-theme="light"] .latest-col:hover .logo-gamerant,
+:root[data-theme="light"] .latest-col:focus-within .logo-gamerant {
+  filter: none;
+  object-position: -10000px 0;
+  background: linear-gradient(to right, var(--text) 0 53.7%, #f47937 53.7% 100%);
+  -webkit-mask: url("../img/logos/gamerant.webp") center / 100% 100% no-repeat;
+  mask: url("../img/logos/gamerant.webp") center / 100% 100% no-repeat;
+}
 .logo-hotspawn { height: 32px; }
 .logo-gamerant { height: 22px; }
 
