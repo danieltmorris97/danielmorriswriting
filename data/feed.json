@@ -1,7 +1,17 @@
 {
  "hotspawn": {
-  "count": 1065,
+  "count": 1067,
   "items": [
+   {
+    "title": "FURIA win one-sided stomp over The One to reach PGL Major Singapore 2026 Grand Final",
+    "url": "https://www.hotspawn.com/counter-strike/news/furia-reach-pgl-major-singapore-2026-grand-final",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "NAVI school G2 and head to the PGL Major Singapore 2026 Grand Final",
+    "url": "https://www.hotspawn.com/counter-strike/news/navi-reach-pgl-major-singapore-2026-grand-final",
+    "date": "2026-12-12"
+   },
    {
     "title": "FURIA slay Spirit and reach PGL Major Singapore 2026 Semi-Finals",
     "url": "https://www.hotspawn.com/counter-strike/news/furia-reach-pgl-major-singapore-2026-semi-finals",
@@ -41,22 +51,22 @@
     "title": "PGL Major Singapore 2026 Stage 3 Day 3 Results: FURIA and FUT Through To Playoffs",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-day-3-results",
     "date": "2026-12-04"
-   },
-   {
-    "title": "PGL Major Singapore 2026 Stage 3 Results Day 2: Falcons and G2 Flounder",
-    "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-results-day-2",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "PGL Major Singapore 2026 Stage 3 Results Day 1: Vitality Fall To Opening Loss",
-    "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-results-day-1",
-    "date": "2026-12-02"
    }
   ]
  },
  "gamerant": {
-  "count": 1849,
+  "count": 1851,
   "items": [
+   {
+    "title": "GTA 6 Players Discover Hidden Piece of Equipment, But There’s a Catch",
+    "url": "https://gamerant.com/gta-6-dslr-camera-equipment/",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "After 22 Years, Half-Life 3 Is Still Missing From The Game Awards",
+    "url": "https://gamerant.com/half-life-3-no-show-game-awards/",
+    "date": "2026-12-12"
+   },
    {
     "title": "It’s Officially the End of an Era for GTA 6",
     "url": "https://gamerant.com/gta-6-99-metacritic-score-gone/",
@@ -105,16 +115,6 @@
    {
     "title": "Divinity Character Creation Officially Detailed By Larian",
     "url": "https://gamerant.com/divinity-character-creation-details/",
-    "date": "2026-12-06"
-   },
-   {
-    "title": "The Walking Dead Star Confirms Surprise GTA 6 Role",
-    "url": "https://gamerant.com/gta-6-the-walking-dead-emily-kinney-role/",
-    "date": "2026-12-06"
-   },
-   {
-    "title": "GTA 6's Biggest Story Spoiler Was Hiding in Plain Sight For Months",
-    "url": "https://gamerant.com/gta-6-tomas-child-story-spoiler/",
     "date": "2026-12-06"
    }
   ]
