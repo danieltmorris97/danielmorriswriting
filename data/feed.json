@@ -1,7 +1,17 @@
 {
  "hotspawn": {
-  "count": 1063,
+  "count": 1065,
   "items": [
+   {
+    "title": "FURIA slay Spirit and reach PGL Major Singapore 2026 Semi-Finals",
+    "url": "https://www.hotspawn.com/counter-strike/news/furia-reach-pgl-major-singapore-2026-semi-finals",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "The One send Vitality packing to reach PGL Major Singapore 2026 Semi-Finals",
+    "url": "https://www.hotspawn.com/counter-strike/news/the-one-reach-pgl-major-singapore-2026-semi-finals",
+    "date": "2026-12-11"
+   },
    {
     "title": "NAVI put down FUT and head to PGL Major Singapore 2026 Semi-Finals",
     "url": "https://www.hotspawn.com/counter-strike/news/navi-head-to-pgl-major-singapore-2026-semi-finals",
@@ -41,22 +51,17 @@
     "title": "PGL Major Singapore 2026 Stage 3 Results Day 1: Vitality Fall To Opening Loss",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-results-day-1",
     "date": "2026-12-02"
-   },
-   {
-    "title": "Best CS2 Pick’Ems For PGL Major Singapore 2026 – Updated For Stage 3!",
-    "url": "https://www.hotspawn.com/counter-strike/news/best-cs2-pickems-for-pgl-major-singapore-2026",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "PGL Major Singapore 2026 Stage 2 Results Day 4: 100 Thieves Continue Miracle Run",
-    "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-results-day-4",
-    "date": "2026-12-01"
    }
   ]
  },
  "gamerant": {
-  "count": 1848,
+  "count": 1849,
   "items": [
+   {
+    "title": "It’s Officially the End of an Era for GTA 6",
+    "url": "https://gamerant.com/gta-6-99-metacritic-score-gone/",
+    "date": "2026-12-11"
+   },
    {
     "title": "Steam Free to Keep Game Promotion for January 2027 Revealed Ahead of Time",
     "url": "https://gamerant.com/steam-free-to-keep-games-january-2027-party-club-hangry-animals/",
@@ -108,14 +113,9 @@
     "date": "2026-12-06"
    },
    {
-    "title": "GTA 6 Online Feature Leaked, And It’s Quietly Hidden In The Game",
-    "url": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts/",
-    "date": "2026-12-05"
-   },
-   {
-    "title": "Red Dead Redemption 2 Can Now Be Played in Co-Op",
-    "url": "https://gamerant.com/red-dead-redemption-2-multiplayer-co-op-mod/",
-    "date": "2026-12-05"
+    "title": "GTA 6's Biggest Story Spoiler Was Hiding in Plain Sight For Months",
+    "url": "https://gamerant.com/gta-6-tomas-child-story-spoiler/",
+    "date": "2026-12-06"
    }
   ]
  },
