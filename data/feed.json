@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1067,
+  "count": 1068,
   "items": [
+   {
+    "title": "FURIA destroy NAVI to win PGL Major Singapore 2026",
+    "url": "https://www.hotspawn.com/counter-strike/news/furia-win-pgl-major-singapore-2026",
+    "date": "2026-12-13"
+   },
    {
     "title": "FURIA win one-sided stomp over The One to reach PGL Major Singapore 2026 Grand Final",
     "url": "https://www.hotspawn.com/counter-strike/news/furia-reach-pgl-major-singapore-2026-grand-final",
@@ -46,17 +51,27 @@
     "title": "PGL Major Singapore 2026 Stage 3 Day 4 Results: Vitality march on to Playoffs",
     "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-day-4-results",
     "date": "2026-12-05"
-   },
-   {
-    "title": "PGL Major Singapore 2026 Stage 3 Day 3 Results: FURIA and FUT Through To Playoffs",
-    "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-day-3-results",
-    "date": "2026-12-04"
    }
   ]
  },
  "gamerant": {
-  "count": 1852,
+  "count": 1855,
   "items": [
+   {
+    "title": "New GTA 6 Mod Adds Pokemon",
+    "url": "https://gamerant.com/gta-6-pokemon-mod/",
+    "date": "2026-12-13"
+   },
+   {
+    "title": "The Witcher 4 is Carrying One Key Feature from Cyberpunk 2077",
+    "url": "https://gamerant.com/the-witcher-4-cyberpunk-2077-interactive-scenes/",
+    "date": "2026-12-13"
+   },
+   {
+    "title": "December 15 is Suddenly an Exciting Day for Halo Players",
+    "url": "https://gamerant.com/halo-campaign-evolved-firefight-update-december-15-2026/",
+    "date": "2026-12-13"
+   },
    {
     "title": "GTA 6 Has Its Own Version of the Swingset Glitch",
     "url": "https://gamerant.com/gta-6-swingset-glitch/",
@@ -101,21 +116,6 @@
     "title": "New Portal 2 Update Quietly Removes Important Feature After 15 Years",
     "url": "https://gamerant.com/portal-2-co-op-matchmaking-disabled/",
     "date": "2026-12-09"
-   },
-   {
-    "title": "Cyberpunk 2077 Gets New Update For December 2026",
-    "url": "https://gamerant.com/cyberpunk-2077-december-2026-update-patch-notes/",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Back 4 Blood 2 Leaked Before The Game Awards",
-    "url": "https://gamerant.com/back-4-blood-2-leak/",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Unofficial GTA 6 PC Port is Making Big Progress Again",
-    "url": "https://gamerant.com/gta-6-unofficial-pc-port-progress-cnf-larp/",
-    "date": "2026-12-06"
    }
   ]
  },
@@ -134,6 +134,6 @@
   "7590110537942306070": 839900,
   "7610516609177865494": 565600,
   "7574897114036145430": 392500,
-  "7609775208869711126": 387400
+  "7609775208869711126": 387500
  }
 }
