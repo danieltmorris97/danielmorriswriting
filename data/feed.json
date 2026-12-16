@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1071,
+  "count": 1072,
   "items": [
+   {
+    "title": "Spirit’s rumored roster roster change is a good start, but it’s not enough to transform their fortunes",
+    "url": "https://www.hotspawn.com/counter-strike/news/spirit-roster-change-rumors-december-2026",
+    "date": "2026-12-15"
+   },
    {
     "title": "Looking back at our bold CS2 predictions for 2026",
     "url": "https://www.hotspawn.com/counter-strike/news/looking-back-at-our-bold-cs2-predictions-for-2026",
@@ -46,17 +51,27 @@
     "title": "NAVI put down FUT and head to PGL Major Singapore 2026 Semi-Finals",
     "url": "https://www.hotspawn.com/counter-strike/news/navi-head-to-pgl-major-singapore-2026-semi-finals",
     "date": "2026-12-10"
-   },
-   {
-    "title": "G2 smash NIP to progress to PGL Major Singapore 2026 Semi-Finals",
-    "url": "https://www.hotspawn.com/counter-strike/news/g2-progress-to-pgl-major-singapore-2026-semi-finals",
-    "date": "2026-12-10"
    }
   ]
  },
  "gamerant": {
-  "count": 1858,
+  "count": 1861,
   "items": [
+   {
+    "title": "GTA 6 Could Leave Millions of Players Behind in 2027",
+    "url": "https://gamerant.com/gta-6-online-social-media-ban-australia-uk/",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "GTA 6 Players Have Found Yet Another Infinite Money Glitch",
+    "url": "https://gamerant.com/gta-6-infinite-money-glitch/",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Star Wars: Knights of the Old Republic Remake Confirms Expanded Romances",
+    "url": "https://gamerant.com/star-wars-knights-of-the-old-republic-kotor-remake-romances/",
+    "date": "2026-12-15"
+   },
    {
     "title": "Brand-New Free Steam ARPG Reaches Over 680,000 Concurrent Players on Launch",
     "url": "https://gamerant.com/path-of-exile-2-concurrent-players-launch-steam/",
@@ -101,28 +116,13 @@
     "title": "After 22 Years, Half-Life 3 Is Still Missing From The Game Awards",
     "url": "https://gamerant.com/half-life-3-no-show-game-awards/",
     "date": "2026-12-12"
-   },
-   {
-    "title": "It’s Officially the End of an Era for GTA 6",
-    "url": "https://gamerant.com/gta-6-99-metacritic-score-gone/",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "Steam Free to Keep Game Promotion for January 2027 Revealed Ahead of Time",
-    "url": "https://gamerant.com/steam-free-to-keep-games-january-2027-party-club-hangry-animals/",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "Diablo 4 Season 16's Best Classes Are Already Set in Stone",
-    "url": "https://gamerant.com/diablo-4-season-16-best-classes-druid-warlock/",
-    "date": "2026-12-10"
    }
   ]
  },
  "tiktok": {
-  "followers": 21700,
+  "followers": 21800,
   "likes": 2600000,
-  "videos": 156
+  "videos": 157
  },
  "tiktok_videos": {
   "7589368519603571990": 1700000,
