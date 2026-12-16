@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1072,
+  "count": 1073,
   "items": [
+   {
+    "title": "Where can karrigan go for the 2027 CS2 season?",
+    "url": "https://www.hotspawn.com/counter-strike/news/where-can-karrigan-go-for-the-2027-cs2-season",
+    "date": "2026-12-16"
+   },
    {
     "title": "Spirit’s rumored roster roster change is a good start, but it’s not enough to transform their fortunes",
     "url": "https://www.hotspawn.com/counter-strike/news/spirit-roster-change-rumors-december-2026",
@@ -46,17 +51,17 @@
     "title": "The One send Vitality packing to reach PGL Major Singapore 2026 Semi-Finals",
     "url": "https://www.hotspawn.com/counter-strike/news/the-one-reach-pgl-major-singapore-2026-semi-finals",
     "date": "2026-12-11"
-   },
-   {
-    "title": "NAVI put down FUT and head to PGL Major Singapore 2026 Semi-Finals",
-    "url": "https://www.hotspawn.com/counter-strike/news/navi-head-to-pgl-major-singapore-2026-semi-finals",
-    "date": "2026-12-10"
    }
   ]
  },
  "gamerant": {
-  "count": 1861,
+  "count": 1862,
   "items": [
+   {
+    "title": "GTA 6 Players Can’t Sleep On This S-Tier Car Exploit",
+    "url": "https://gamerant.com/gta-6-advanced-tracker-car-exploit/",
+    "date": "2026-12-16"
+   },
    {
     "title": "GTA 6 Could Leave Millions of Players Behind in 2027",
     "url": "https://gamerant.com/gta-6-online-social-media-ban-australia-uk/",
@@ -111,18 +116,13 @@
     "title": "GTA 6 Players Discover Hidden Piece of Equipment, But There’s a Catch",
     "url": "https://gamerant.com/gta-6-dslr-camera-equipment/",
     "date": "2026-12-12"
-   },
-   {
-    "title": "After 22 Years, Half-Life 3 Is Still Missing From The Game Awards",
-    "url": "https://gamerant.com/half-life-3-no-show-game-awards/",
-    "date": "2026-12-12"
    }
   ]
  },
  "tiktok": {
   "followers": 21800,
   "likes": 2600000,
-  "videos": 157
+  "videos": 158
  },
  "tiktok_videos": {
   "7589368519603571990": 1700000,
@@ -131,7 +131,7 @@
   "7593458460151254294": 1200000,
   "7600500931897101590": 1100000,
   "7584916975340539158": 1100000,
-  "7590110537942306070": 839900,
+  "7590110537942306070": 840000,
   "7610516609177865494": 565600,
   "7574897114036145430": 392500,
   "7609775208869711126": 387500
