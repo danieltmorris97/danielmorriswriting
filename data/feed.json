@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1074,
+  "count": 1075,
   "items": [
+   {
+    "title": "January 2027 is going to be huge for CS2 skins enjoyers",
+    "url": "https://www.hotspawn.com/counter-strike/news/cs2-skins-armory-expiring-january-2027",
+    "date": "2026-12-17"
+   },
    {
     "title": "Singapore Major Champions stickers released in new CS2 update",
     "url": "https://www.hotspawn.com/counter-strike/news/singapore-major-champions-stickers-released-in-new-cs2-update",
@@ -46,17 +51,22 @@
     "title": "NAVI school G2 and head to the PGL Major Singapore 2026 Grand Final",
     "url": "https://www.hotspawn.com/counter-strike/news/navi-reach-pgl-major-singapore-2026-grand-final",
     "date": "2026-12-12"
-   },
-   {
-    "title": "FURIA slay Spirit and reach PGL Major Singapore 2026 Semi-Finals",
-    "url": "https://www.hotspawn.com/counter-strike/news/furia-reach-pgl-major-singapore-2026-semi-finals",
-    "date": "2026-12-11"
    }
   ]
  },
  "gamerant": {
-  "count": 1864,
+  "count": 1866,
   "items": [
+   {
+    "title": "Marathon is Officially Going Free-to-Play in 2027",
+    "url": "https://gamerant.com/marathon-free-to-play-2027/",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Divinity Fans Think They’ve Spotted the First New Companion",
+    "url": "https://gamerant.com/divinity-new-companion-spotted/",
+    "date": "2026-12-17"
+   },
    {
     "title": "GTA 6 Speedrun Has Beat the Game in Under 22 Hours",
     "url": "https://gamerant.com/gta-6-speedrun-world-record/",
@@ -105,16 +115,6 @@
    {
     "title": "New GTA 6 Mod Adds Pokemon",
     "url": "https://gamerant.com/gta-6-pokemon-mod/",
-    "date": "2026-12-13"
-   },
-   {
-    "title": "The Witcher 4 is Carrying One Key Feature from Cyberpunk 2077",
-    "url": "https://gamerant.com/the-witcher-4-cyberpunk-2077-interactive-scenes/",
-    "date": "2026-12-13"
-   },
-   {
-    "title": "December 15 is Suddenly an Exciting Day for Halo Players",
-    "url": "https://gamerant.com/halo-campaign-evolved-firefight-update-december-15-2026/",
     "date": "2026-12-13"
    }
   ]
