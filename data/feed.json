@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1073,
+  "count": 1074,
   "items": [
+   {
+    "title": "Singapore Major Champions stickers released in new CS2 update",
+    "url": "https://www.hotspawn.com/counter-strike/news/singapore-major-champions-stickers-released-in-new-cs2-update",
+    "date": "2026-12-16"
+   },
    {
     "title": "Where can karrigan go for the 2027 CS2 season?",
     "url": "https://www.hotspawn.com/counter-strike/news/where-can-karrigan-go-for-the-2027-cs2-season",
@@ -46,17 +51,22 @@
     "title": "FURIA slay Spirit and reach PGL Major Singapore 2026 Semi-Finals",
     "url": "https://www.hotspawn.com/counter-strike/news/furia-reach-pgl-major-singapore-2026-semi-finals",
     "date": "2026-12-11"
-   },
-   {
-    "title": "The One send Vitality packing to reach PGL Major Singapore 2026 Semi-Finals",
-    "url": "https://www.hotspawn.com/counter-strike/news/the-one-reach-pgl-major-singapore-2026-semi-finals",
-    "date": "2026-12-11"
    }
   ]
  },
  "gamerant": {
-  "count": 1862,
+  "count": 1864,
   "items": [
+   {
+    "title": "GTA 6 Speedrun Has Beat the Game in Under 22 Hours",
+    "url": "https://gamerant.com/gta-6-speedrun-world-record/",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "Arthur Morgan Robs Convenience Stores In New GTA 6 Mod",
+    "url": "https://gamerant.com/gta-6-arthur-morgan-mod/",
+    "date": "2026-12-16"
+   },
    {
     "title": "GTA 6 Players Can’t Sleep On This S-Tier Car Exploit",
     "url": "https://gamerant.com/gta-6-advanced-tracker-car-exploit/",
@@ -106,16 +116,6 @@
     "title": "December 15 is Suddenly an Exciting Day for Halo Players",
     "url": "https://gamerant.com/halo-campaign-evolved-firefight-update-december-15-2026/",
     "date": "2026-12-13"
-   },
-   {
-    "title": "GTA 6 Has Its Own Version of the Swingset Glitch",
-    "url": "https://gamerant.com/gta-6-swingset-glitch/",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "GTA 6 Players Discover Hidden Piece of Equipment, But There’s a Catch",
-    "url": "https://gamerant.com/gta-6-dslr-camera-equipment/",
-    "date": "2026-12-12"
    }
   ]
  },
