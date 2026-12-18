@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1077,
+  "count": 1078,
   "items": [
+   {
+    "title": "Thunderpick World Championship 2027 confirms Malta return, $1 million prize pool",
+    "url": "https://www.hotspawn.com/counter-strike/news/thunderpick-world-championship-2027-additional-information",
+    "date": "2026-12-18"
+   },
    {
     "title": "VAC Live is even getting the pros, as f0rest receives a cooldown for ‘irregular gameplay’",
     "url": "https://www.hotspawn.com/counter-strike/news/f0rest-vac-live-cooldown",
@@ -46,17 +51,17 @@
     "title": "All MVPs of PGL Major Singapore 2026",
     "url": "https://www.hotspawn.com/counter-strike/news/all-pgl-major-singapore-2026-mvps",
     "date": "2026-12-14"
-   },
-   {
-    "title": "FURIA destroy NAVI to win PGL Major Singapore 2026",
-    "url": "https://www.hotspawn.com/counter-strike/news/furia-win-pgl-major-singapore-2026",
-    "date": "2026-12-13"
    }
   ]
  },
  "gamerant": {
-  "count": 1867,
+  "count": 1868,
   "items": [
+   {
+    "title": "IO Interactive Officially Announces 007 First Light Sequel",
+    "url": "https://gamerant.com/007-first-light-sequel-announcement/",
+    "date": "2026-12-18"
+   },
    {
     "title": "December 22 is Suddenly an Exciting Day for Diablo 4 Players",
     "url": "https://gamerant.com/diablo-4-midwinter-blight-event-december-22-2026/",
@@ -111,18 +116,13 @@
     "title": "Divinity Fans Suddenly Need to Mark April 2027 in Their Calendars",
     "url": "https://gamerant.com/divinity-gameplay-first-look-pax-east-april-2027/",
     "date": "2026-12-14"
-   },
-   {
-    "title": "Steam Users Have Limited Time to Claim 2026 Survival Game Completely Free of Charge",
-    "url": "https://gamerant.com/steam-free-games-december-2026-cave-of-treats/",
-    "date": "2026-12-14"
    }
   ]
  },
  "tiktok": {
   "followers": 21800,
   "likes": 2600000,
-  "videos": 159
+  "videos": 160
  },
  "tiktok_videos": {
   "7589368519603571990": 1700000,
