@@ -1,7 +1,22 @@
 {
  "hotspawn": {
-  "count": 1078,
+  "count": 1081,
   "items": [
+   {
+    "title": "dima just released a new CS2 Operation, and Valve should be embarrassed",
+    "url": "https://www.hotspawn.com/counter-strike/news/dima-new-cs2-operation",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "If Twistzz goes to NAVI, then FaZe might as well close their doors",
+    "url": "https://www.hotspawn.com/counter-strike/news/twistzz-navi-opinion",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "Four teams secure ESL Pro League Season 25 spots via ESL Challenger League",
+    "url": "https://www.hotspawn.com/counter-strike/news/four-teams-secure-esl-pro-league-season-25-spots",
+    "date": "2026-12-19"
+   },
    {
     "title": "Thunderpick World Championship 2027 confirms Malta return, $1 million prize pool",
     "url": "https://www.hotspawn.com/counter-strike/news/thunderpick-world-championship-2027-additional-information",
@@ -36,27 +51,17 @@
     "title": "Spirit’s rumored roster roster change is a good start, but it’s not enough to transform their fortunes",
     "url": "https://www.hotspawn.com/counter-strike/news/spirit-roster-change-rumors-december-2026",
     "date": "2026-12-15"
-   },
-   {
-    "title": "Looking back at our bold CS2 predictions for 2026",
-    "url": "https://www.hotspawn.com/counter-strike/news/looking-back-at-our-bold-cs2-predictions-for-2026",
-    "date": "2026-12-14"
-   },
-   {
-    "title": "Is the Vitality era officially over?",
-    "url": "https://www.hotspawn.com/counter-strike/news/is-the-vitality-era-officially-over",
-    "date": "2026-12-14"
-   },
-   {
-    "title": "All MVPs of PGL Major Singapore 2026",
-    "url": "https://www.hotspawn.com/counter-strike/news/all-pgl-major-singapore-2026-mvps",
-    "date": "2026-12-14"
    }
   ]
  },
  "gamerant": {
-  "count": 1870,
+  "count": 1871,
   "items": [
+   {
+    "title": "January 5 Is Officially the Deadline for 3 Diablo 4 Celebration Packs",
+    "url": "https://gamerant.com/diablo-4-celebration-packs-january-5-deadline/",
+    "date": "2026-12-19"
+   },
    {
     "title": "New GTA 6 Updates Have Already Slowed Down",
     "url": "https://gamerant.com/new-gta-6-updates-slowing-down/",
@@ -110,11 +115,6 @@
    {
     "title": "GTA 6 Players Have Found Yet Another Infinite Money Glitch",
     "url": "https://gamerant.com/gta-6-infinite-money-glitch/",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Star Wars: Knights of the Old Republic Remake Confirms Expanded Romances",
-    "url": "https://gamerant.com/star-wars-knights-of-the-old-republic-kotor-remake-romances/",
     "date": "2026-12-15"
    }
   ]
