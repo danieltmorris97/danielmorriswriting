@@ -55,8 +55,13 @@
   ]
  },
  "gamerant": {
-  "count": 1871,
+  "count": 1872,
   "items": [
+   {
+    "title": "New Starfield Mod is a Game-Changer",
+    "url": "https://gamerant.com/starfield-ray-tracing-mod/",
+    "date": "2026-12-19"
+   },
    {
     "title": "January 5 Is Officially the Deadline for 3 Diablo 4 Celebration Packs",
     "url": "https://gamerant.com/diablo-4-celebration-packs-january-5-deadline/",
@@ -111,18 +116,13 @@
     "title": "GTA 6 Could Leave Millions of Players Behind in 2027",
     "url": "https://gamerant.com/gta-6-online-social-media-ban-australia-uk/",
     "date": "2026-12-15"
-   },
-   {
-    "title": "GTA 6 Players Have Found Yet Another Infinite Money Glitch",
-    "url": "https://gamerant.com/gta-6-infinite-money-glitch/",
-    "date": "2026-12-15"
    }
   ]
  },
  "tiktok": {
   "followers": 21800,
   "likes": 2600000,
-  "videos": 160
+  "videos": 161
  },
  "tiktok_videos": {
   "7589368519603571990": 1700000,
