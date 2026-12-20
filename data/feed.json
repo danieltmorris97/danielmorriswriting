@@ -1,7 +1,17 @@
 {
  "hotspawn": {
-  "count": 1081,
+  "count": 1083,
   "items": [
+   {
+    "title": "Next CS2 map pool change quietly teased by Valve",
+    "url": "https://www.hotspawn.com/counter-strike/news/cobblestone-next-cs2-map-pool-change",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "GOSH win eXTREMESLAND 2026 as s1mple picks up another LAN trophy",
+    "url": "https://www.hotspawn.com/counter-strike/news/gosh-win-extremesland-2026",
+    "date": "2026-12-20"
+   },
    {
     "title": "dima just released a new CS2 Operation, and Valve should be embarrassed",
     "url": "https://www.hotspawn.com/counter-strike/news/dima-new-cs2-operation",
@@ -41,22 +51,22 @@
     "title": "Singapore Major Champions stickers released in new CS2 update",
     "url": "https://www.hotspawn.com/counter-strike/news/singapore-major-champions-stickers-released-in-new-cs2-update",
     "date": "2026-12-16"
-   },
-   {
-    "title": "Where can karrigan go for the 2027 CS2 season?",
-    "url": "https://www.hotspawn.com/counter-strike/news/where-can-karrigan-go-for-the-2027-cs2-season",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Spirit’s rumored roster roster change is a good start, but it’s not enough to transform their fortunes",
-    "url": "https://www.hotspawn.com/counter-strike/news/spirit-roster-change-rumors-december-2026",
-    "date": "2026-12-15"
    }
   ]
  },
  "gamerant": {
-  "count": 1873,
+  "count": 1875,
   "items": [
+   {
+    "title": "New GTA 6 Online Details Leaked",
+    "url": "https://gamerant.com/gta-6-online-leaks-crossplay-game-modes/",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "Witcher 4 Narrative Director Details Side Quest Approach",
+    "url": "https://gamerant.com/witcher-4-side-quests-approach/",
+    "date": "2026-12-20"
+   },
    {
     "title": "GTA 6 Players Need to Head to This Location on December 25",
     "url": "https://gamerant.com/gta-6-christmas-house-december-25-2026/",
@@ -105,16 +115,6 @@
    {
     "title": "GTA 6 Speedrun Has Beat the Game in Under 22 Hours",
     "url": "https://gamerant.com/gta-6-speedrun-world-record/",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "Arthur Morgan Robs Convenience Stores In New GTA 6 Mod",
-    "url": "https://gamerant.com/gta-6-arthur-morgan-mod/",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "GTA 6 Players Can’t Sleep On This S-Tier Car Exploit",
-    "url": "https://gamerant.com/gta-6-advanced-tracker-car-exploit/",
     "date": "2026-12-16"
    }
   ]
