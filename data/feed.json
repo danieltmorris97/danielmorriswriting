@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1083,
+  "count": 1084,
   "items": [
+   {
+    "title": "Gaules announces G3X CS2 team return after 10 years",
+    "url": "https://www.hotspawn.com/counter-strike/news/gaules-announces-g3x-cs2-team-return",
+    "date": "2026-12-22"
+   },
    {
     "title": "Next CS2 map pool change quietly teased by Valve",
     "url": "https://www.hotspawn.com/counter-strike/news/cobblestone-next-cs2-map-pool-change",
@@ -46,17 +51,17 @@
     "title": "January 2027 is going to be huge for CS2 skins enjoyers",
     "url": "https://www.hotspawn.com/counter-strike/news/cs2-skins-armory-expiring-january-2027",
     "date": "2026-12-17"
-   },
-   {
-    "title": "Singapore Major Champions stickers released in new CS2 update",
-    "url": "https://www.hotspawn.com/counter-strike/news/singapore-major-champions-stickers-released-in-new-cs2-update",
-    "date": "2026-12-16"
    }
   ]
  },
  "gamerant": {
-  "count": 1885,
+  "count": 1886,
   "items": [
+   {
+    "title": "Ex-Rockstar Dev Says AI Will Help Fast-Track Red Dead Redemption 3 and Outdo GTA 6",
+    "url": "https://gamerant.com/red-dead-redemption-3-ai-rockstar-dev-comments-gta-6/",
+    "date": "2026-12-24"
+   },
    {
     "title": "GTA Online Christmas Update is Out Now",
     "url": "https://gamerant.com/gta-online-christmas-update-december-2026/",
@@ -111,16 +116,11 @@
     "title": "New GTA 6 Online Details Leaked",
     "url": "https://gamerant.com/gta-6-online-leaks-crossplay-game-modes/",
     "date": "2026-12-20"
-   },
-   {
-    "title": "Witcher 4 Narrative Director Details Side Quest Approach",
-    "url": "https://gamerant.com/witcher-4-side-quests-approach/",
-    "date": "2026-12-20"
    }
   ]
  },
  "tiktok": {
-  "followers": 21800,
+  "followers": 21900,
   "likes": 2600000,
   "videos": 161
  },
@@ -131,7 +131,7 @@
   "7593458460151254294": 1200000,
   "7600500931897101590": 1100000,
   "7584916975340539158": 1100000,
-  "7590110537942306070": 840100,
+  "7590110537942306070": 840000,
   "7610516609177865494": 565600,
   "7574897114036145430": 392500,
   "7609775208869711126": 387500
