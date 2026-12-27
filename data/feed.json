@@ -1,7 +1,12 @@
 {
  "hotspawn": {
-  "count": 1084,
+  "count": 1085,
   "items": [
+   {
+    "title": "Spirit promote syph0 as zont1x moved to the bench",
+    "url": "https://www.hotspawn.com/counter-strike/news/spirit-promote-syph0-as-zont1x-moved-to-the-bench",
+    "date": "2026-12-27"
+   },
    {
     "title": "Gaules announces G3X CS2 team return after 10 years",
     "url": "https://www.hotspawn.com/counter-strike/news/gaules-announces-g3x-cs2-team-return",
@@ -46,17 +51,17 @@
     "title": "BLAST Las Vegas Major 2028 officially announced",
     "url": "https://www.hotspawn.com/counter-strike/news/blast-las-vegas-major-2028-officially-announced",
     "date": "2026-12-18"
-   },
-   {
-    "title": "January 2027 is going to be huge for CS2 skins enjoyers",
-    "url": "https://www.hotspawn.com/counter-strike/news/cs2-skins-armory-expiring-january-2027",
-    "date": "2026-12-17"
    }
   ]
  },
  "gamerant": {
-  "count": 1893,
+  "count": 1894,
   "items": [
+   {
+    "title": "New GTA 6 Online Feature Would Be a Game-Changer",
+    "url": "https://gamerant.com/new-gta-6-online-features-multiplayer-servers-marketplace/",
+    "date": "2026-12-27"
+   },
    {
     "title": "Grand Theft Auto 6 Mod Adds GTA 5's Los Santos to the Game",
     "url": "https://gamerant.com/gta-6-mod-los-santos/",
@@ -110,11 +115,6 @@
    {
     "title": "Leaker Claims Aspyr's Star Wars KOTOR Remake Had Baldur's Gate 3-Style Romance",
     "url": "https://gamerant.com/star-wars-kotor-remake-romance-options/",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "Rockstar Finally Explains GTA 6's Major Cameo",
-    "url": "https://gamerant.com/gta-6-niko-bellic-cameo-explained/",
     "date": "2026-12-22"
    }
   ]
